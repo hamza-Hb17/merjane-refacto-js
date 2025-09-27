@@ -7,7 +7,6 @@ import {configureDiContext} from './di/di.context.js';
 import shutdownPlugin from './shutdown/shutdown.plugin.js';
 import {drizzlePlugin} from './plugins/db/drizzle.plugin.js';
 import ordersRoutes from './routes/orders';
-import { makeOrderService } from './services/orderService';
 import { setGlobalErrorHandler } from './errors';
 
 export async function buildFastify() {
@@ -30,6 +29,6 @@ export async function buildFastify() {
 	});
 
 	setGlobalErrorHandler(server);
-	
+
 	return server;
 }
