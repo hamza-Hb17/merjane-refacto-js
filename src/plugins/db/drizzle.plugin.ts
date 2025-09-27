@@ -2,7 +2,7 @@ import {type FastifyPluginAsync} from 'fastify';
 import fastifyPlugin from 'fastify-plugin';
 import SqliteDatabase from 'better-sqlite3';
 import {drizzle} from 'drizzle-orm/better-sqlite3';
-import {CONFIG} from '../configuration/index.js';
+import {CONFIG} from '../../configuration/index.js';
 import * as schema from './schema.js';
 import {type Database} from './type.js';
 

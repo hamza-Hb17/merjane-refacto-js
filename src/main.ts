@@ -15,6 +15,8 @@ const main = async () => {
 	server.listen({host: '0.0.0.0', port: serverConfig.port}, error => {
 		if (error) {
 			throw error;
+		} else {
+			console.log(`Listing on ${serverConfig.port} Port`)
 		}
 	});
 

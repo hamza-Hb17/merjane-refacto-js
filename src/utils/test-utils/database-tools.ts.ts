@@ -7,7 +7,7 @@ import {
 	uniqueNamesGenerator, adjectives, colors, animals,
 } from 'unique-names-generator';
 import fg from 'fast-glob';
-import * as schema from '@/db/schema.js';
+import * as schema from '@/plugins/db/schema.js';
 
 const exec = promisify(execCallback);
 
@@ -19,6 +19,7 @@ export async function cleanAllLooseDatabases(prefix: string) {
 }
 
 export async function cleanUp(databaseName: string) {
+	console.log('======', databaseName)
 	await rm(databaseName, {force: true});
 }
 

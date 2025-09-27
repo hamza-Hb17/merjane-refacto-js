@@ -5,7 +5,7 @@ import {eq} from 'drizzle-orm';
 import fastifyPlugin from 'fastify-plugin';
 import {serializerCompiler, validatorCompiler, type ZodTypeProvider} from 'fastify-type-provider-zod';
 import {z} from 'zod';
-import {orders, products} from '@/db/schema.js';
+import {orders, products} from '@/plugins/db/schema.js';
 
 export const myController = fastifyPlugin(async server => {
 	// Add schema validator and serializer

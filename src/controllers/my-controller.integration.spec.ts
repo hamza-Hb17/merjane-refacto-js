@@ -13,8 +13,8 @@ import {
 	products,
 	orders,
 	ordersToProducts,
-} from '@/db/schema.js';
-import {type Database} from '@/db/type.js';
+} from '@/plugins/db/schema.js';
+import {type Database} from '@/plugins/db/type.js';
 import {buildFastify} from '@/fastify.js';
 
 describe('MyController Integration Tests', () => {
